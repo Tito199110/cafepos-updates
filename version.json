@@ -1,8 +1,4 @@
-{
-  "version": "1.2.2",
-  "date": "2026-12-15",
-  "url": "https://github.com/Tito199110/cafepos-updates/releases/latest",
-  "notes_ar": ["تسريع البرنامج", "تحسينات أمان وإصلاحات"],
-  "notes_en": ["Faster app", "Security improvements and fixes"],
-  "mandatory": false
-}
+"version": "1.3.0",
+"date": "2026-12-15",
+"notes_ar": ["طباعة مباشرة على الطابعة الحرارية", "فتح درج النقود تلقائياً"],
+"notes_en": ["Direct thermal printing", "Automatic cash drawer"],
